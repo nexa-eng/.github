@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="770" height="154" viewBox="0 0 770 154" role="img" aria-label="nexa-eng commit activity, last 52 weeks: 4922 commits">
-<title>nexa-eng — 4922 commits in the last 52 weeks</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="154" viewBox="0 0 770 154" role="img" aria-label="nexa-eng commit activity, last 52 weeks: 5000 commits">
+<title>nexa-eng — 5000 commits in the last 52 weeks</title>
 <text x="36" y="17" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10">May</text>
 <text x="50" y="17" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10">Jun</text>
 <text x="162" y="17" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10">Jul</text>
@@ -351,7 +351,7 @@
 <rect x="708" y="38" width="11" height="11" rx="2" fill="#26a641" data-date="2026-11-30" data-count="22"/>
 <rect x="708" y="52" width="11" height="11" rx="2" fill="#39d353" data-date="2026-12-01" data-count="53"/>
 <rect x="708" y="66" width="11" height="11" rx="2" fill="#006d32" data-date="2026-12-02" data-count="14"/>
-<rect x="708" y="80" width="11" height="11" rx="2" fill="#26a641" data-date="2026-12-03" data-count="22"/>
+<rect x="708" y="80" width="11" height="11" rx="2" fill="#26a641" data-date="2026-12-03" data-count="23"/>
 <rect x="708" y="94" width="11" height="11" rx="2" fill="#39d353" data-date="2026-12-04" data-count="39"/>
 <rect x="708" y="108" width="11" height="11" rx="2" fill="#26a641" data-date="2026-12-05" data-count="22"/>
 <rect x="722" y="24" width="11" height="11" rx="2" fill="#0e4429" data-date="2026-12-06" data-count="1"/>
@@ -369,11 +369,12 @@
 <rect x="736" y="94" width="11" height="11" rx="2" fill="#0e4429" data-date="2026-12-18" data-count="3"/>
 <rect x="736" y="108" width="11" height="11" rx="2" fill="#0e4429" data-date="2026-12-19" data-count="2"/>
 <rect x="750" y="24" width="11" height="11" rx="2" fill="#0e4429" data-date="2026-12-20" data-count="7"/>
-<rect x="750" y="38" width="11" height="11" rx="2" fill="#26a641" data-date="2026-12-21" data-count="17"/>
+<rect x="750" y="38" width="11" height="11" rx="2" fill="#26a641" data-date="2026-12-21" data-count="19"/>
 <rect x="750" y="52" width="11" height="11" rx="2" fill="#006d32" data-date="2026-12-22" data-count="14"/>
-<rect x="750" y="66" width="11" height="11" rx="2" fill="#006d32" data-date="2026-12-23" data-count="14"/>
-<rect x="750" y="80" width="11" height="11" rx="2" fill="#26a641" data-date="2026-12-24" data-count="28"/>
-<text x="36" y="138" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10">4,922 commits in the last year · 45 active repositories · updated 2026-12-25 (JST)</text>
+<rect x="750" y="66" width="11" height="11" rx="2" fill="#006d32" data-date="2026-12-23" data-count="16"/>
+<rect x="750" y="80" width="11" height="11" rx="2" fill="#39d353" data-date="2026-12-24" data-count="34"/>
+<rect x="750" y="94" width="11" height="11" rx="2" fill="#39d353" data-date="2026-12-25" data-count="67"/>
+<text x="36" y="138" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10">5,000 commits in the last year · 45 active repositories · updated 2026-12-26 (JST)</text>
 <text x="644" y="138" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" text-anchor="end">Less</text>
 <rect x="648" y="129" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="662" y="129" width="11" height="11" rx="2" fill="#0e4429"/>
